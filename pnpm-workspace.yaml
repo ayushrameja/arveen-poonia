@@ -1,3 +1,6 @@
 allowBuilds:
   '@parcel/watcher': true
   esbuild: true
+overrides:
+  css-what@>=2.0.0 <8.1.0: ^8.1.0
+  css-what@>=3.0.0 <8.1.0: ^8.1.0
